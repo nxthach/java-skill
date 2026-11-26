@@ -1,0 +1,12 @@
+Use sql-review skill.
+
+Analyze this PostgreSQL query.
+
+The table contains approximately 80 million records.
+
+Please:
+- Identify performance bottlenecks
+- Analyze JOIN operations
+- Recommend indexes
+- Consider materialized views
+- Explain how to verify improvements

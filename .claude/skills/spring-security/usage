@@ -1,0 +1,10 @@
+Use spring-security skill.
+
+Review our Spring Boot SecurityConfig.
+
+Check:
+- JWT authentication
+- Role-based authorization
+- Endpoint permissions
+- CSRF and CORS
+- Potential security vulnerabilities
